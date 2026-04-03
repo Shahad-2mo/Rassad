@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rassad - سجل الأخطاء</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.10.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Tajawal', 'sans-serif'] },
+                    colors: { 
+                        'ksa-green': '#0F6E56', 
+                        'ksa-red': '#E84C3D', 
+                        'ksa-yellow': '#F1C40F' 
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-base-200 text-base-content">
+
+    <div class="drawer lg:drawer-open">
+        <input id="my-drawer-2" type="checkbox" class="drawer-toggle" />
+        
+        <div class="drawer-content flex flex-col">
+            
+            <div class="navbar bg-base-100 shadow-sm px-6 w-full flex justify-between">
+                <div class="flex-none lg:hidden">
+                    <label for="my-drawer-2" class="btn btn-square btn-ghost">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="inline-block w-6 h-6 stroke-current"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </label>
+                </div>
+                <div class="flex-1">
+                    <a class="text-2xl font-bold !text-ksa-green">Rassad</a>
+                </div>
+                 <div class="flex-none">
+                    <label class="swap swap-rotate btn btn-ghost btn-circle">
+                        <input type="checkbox" id="theme-toggle" />
+                        <svg class="swap-off fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z"/></svg>
+                        <svg class="swap-on fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z"/></svg>
+                    </label>
+                </div>
+            </div>
+
+            <main class="p-6">
+                <div class="max-w-6xl mx-auto">
+                    <h1 class="text-2xl font-bold mb-6 !text-ksa-green">سجل الأخطاء المرصودة</h1>
+
+                    <div class="overflow-x-auto bg-base-100 rounded-box shadow">
+                        <table class="table w-full">
+                            <thead>
+                                <tr class="bg-base-200">
+                                    <th>المعرّف</th>
+                                    <th>نوع الخطأ</th>
+                                    <th>الحالة</th>
+                                    <th>التاريخ</th>
+                                    <th>الإجراء</th>
+                                </tr>
+                            </thead>
+                            <tbody id="logs-tbody">
+                                <tr>
+                                    <td colspan="5" class="text-center py-10">
+                                        <div class="flex flex-col items-center gap-2 text-gray-400">
+
+                                            <span class="text-sm">لا توجد سجلات بعد</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Modal عرض التفاصيل -->
+            <dialog id="log-modal" class="modal">
+                <div class="modal-box max-w-lg">
+                    <h3 class="font-bold text-lg mb-1" id="modal-id"></h3>
+                    <p class="text-xs text-gray-400 mb-4" id="modal-date"></p>
+                    <div id="modal-violations" class="space-y-2"></div>
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <button class="btn">إغلاق</button>
+                        </form>
+                    </div>
+                </div>
+                <form method="dialog" class="modal-backdrop"><button>إغلاق</button></form>
+            </dialog>
+
+
+        </div> 
+
+        <div class="drawer-side border-l border-base-300">
+            <label for="my-drawer-2" class="drawer-overlay"></label> 
+            <ul class="menu p-4 w-64 min-h-full bg-base-100 text-base-content text-lg font-medium">
+                <li class="mb-4 text-center !text-ksa-green font-bold text-2xl">Rassad</li>
+                
+                <li><a href="index.html">لوحة التحكم</a></li>
+                <li><a href="live_form.html">الاستمارة الحية</a></li>
+                <li><a href="upload.html">رفع ملفات Excel</a></li>
+             <li><a href="logs.html"class="active bg-ksa-green text-white">سجل الأخطاء</a></li>
+                <li><a href="rules.html" >القواعد</a></li>
+                <li><a href="settings.html">الإعدادات</a></li>
+            </ul>
+        </div>
+    </div>
+     
+    <script src="api.js"></script>
+    <script src="events.js"></script>
+<script>
+    (function() {
+        var tbody = document.getElementById('logs-tbody');
+
+        var all    = RassadAPI.store.getAll();
+        var errors = all.filter(function(r) {
+            return r.decision === 'Reject' || r.decision === 'Review';
+        });
+
+        if (errors.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="5" class="text-center py-10">'
+        + '<div class="flex flex-col items-center gap-2 text-gray-400">'
+        + '<svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 opacity-25" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'
+        + '<span class="text-sm">لا توجد سجلات بعد</span>'
+        + '</div></td></tr>';
+            return;
+        }
+
+        function errorType(violations) {
+            var hasHard = violations.some(function(v) { return v.layer === 'Rules'; });
+            var hasNLP  = violations.some(function(v) { return v.layer === 'NLP'; });
+            if (hasHard) return { label: 'خطأ حتمي',    cls: 'badge-error'   };
+            if (hasNLP)  return { label: 'تناقض دلالي', cls: 'badge-warning' };
+            return     { label: 'تحذير',        cls: 'badge-warning' };
+        }
+
+        function statusLabel(decision) {
+            var map = { Reject: 'مرفوض', Review: 'قيد المراجعة', Accept: 'مقبول' };
+            return map[decision] || decision || '—';
+        }
+
+        tbody.innerHTML = errors.map(function(r) {
+            var err  = errorType(r.violations);
+            var date = r.created_at ? r.created_at.slice(0, 10) : '—';
+            var rid  = (r.id || '—');
+            return '<tr class="hover">'
+        + '<td class="font-mono text-xs text-gray-500">' + rid + '</td>'
+        + '<td><span class="badge ' + err.cls + '">' + err.label + '</span></td>'
+        + '<td class="text-sm">' + statusLabel(r.decision) + '</td>'
+        + '<td class="text-sm text-gray-400">' + date + '</td>'
+        + '<td><button class="btn btn-ghost btn-xs" style="color:#0F6E56" '
+        + 'onclick="showLogDetails(\'' + rid + '\')">عرض</button></td>'
+        + '</tr>';
+        }).join('');
+    })();
+
+    window.showLogDetails = function(id) {
+        var all    = RassadAPI.store.getAll();
+        var record = all.find(function(r) { return r.id === id; });
+        if (!record) return;
+
+        document.getElementById('modal-id').textContent   = 'المعرّف: ' + record.id;
+        document.getElementById('modal-date').textContent = 'التاريخ: ' + (record.created_at ? record.created_at.slice(0,10) : '—');
+
+        var vHtml = (record.violations || []).map(function(v) {
+            var isErr = v.layer === 'Rules';
+            var cls   = isErr ? 'bg-red-50 text-red-800 border-red-200' : 'bg-orange-50 text-orange-800 border-orange-200';
+            return '<div class="alert border ' + cls + ' text-sm mb-2">'
+        + '<div><span class="font-bold text-xs opacity-60">'
+        + (v.layer||'') + (v.rule_id ? ' · ' + v.rule_id : '')
+        + '</span><br/><span>' + (v.message_ar || v.message || '') + '</span></div></div>';
+        }).join('');
+
+        document.getElementById('modal-violations').innerHTML = vHtml ||
+            '<p class="text-gray-400 text-sm text-center py-4">لا توجد تفاصيل</p>';
+
+        document.getElementById('log-modal').showModal();
+    };
+    </script>
+</body>
+</html>

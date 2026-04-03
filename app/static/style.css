@@ -1,0 +1,88 @@
+/* =========================================
+   ملف التنسيقات الموحد — نظام Rassad
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Tajawal', sans-serif;
+}
+
+/* --- لون الشعار الثابت --- */
+.text-ksa-green {
+    color: #0F6E56 !important;
+}
+
+/* --- القائمة الجانبية --- */
+.menu li a.active {
+    background-color: #0F6E56 !important;
+    color: #ffffff !important;
+}
+
+/* --- Dropzone --- */
+.dropzone {
+    border: 2px dashed #0F6E56 !important;
+    border-radius: 1.5rem !important;
+    background-color: #f9fafb !important;
+    transition: all 0.3s ease;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropzone:hover {
+    background-color: rgba(15, 110, 86, 0.05) !important;
+    border-style: solid !important;
+}
+
+/* --- نتائج الفحص الفوري --- */
+#validation-results .alert {
+    border-radius: 0.75rem;
+    margin-bottom: 0.5rem;
+    animation: slideIn 0.2s ease-out;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* نبضة خفيفة عند التحديث */
+#validation-results {
+    transition: opacity 0.15s ease;
+}
+
+#validation-results.updating {
+    opacity: 0.6;
+}
+
+/* --- شارات القرار (badge) --- */
+.badge-success { background-color: #d1fae5; color: #065f46; border-color: #6ee7b7; }
+.badge-warning { background-color: #fef3c7; color: #92400e; border-color: #fcd34d; }
+.badge-error   { background-color: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+
+/* --- زر الفحص --- */
+.btn.submit-all,
+button[style*="#0F6E56"] {
+    background-color: #0F6E56 !important;
+    color: #ffffff !important;
+    transition: opacity 0.2s;
+}
+button[style*="#0F6E56"]:hover {
+    opacity: 0.88;
+}
+
+/* --- الوضع الداكن --- */
+[data-theme="dark"] .dropzone {
+    background-color: #1d232a !important;
+}
+
+[data-theme="dark"] .text-ksa-green {
+    color: #2dd4bf !important;
+}
+
+[data-theme="dark"] #validation-results .alert {
+    border-width: 1px;
+}

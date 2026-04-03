@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rassad - الإعدادات</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.10.1/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Tajawal', 'sans-serif'] },
+                    colors: { 'ksa-green': '#0F6E56' }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-base-200 text-base-content">
+
+    <div class="drawer lg:drawer-open">
+        <input id="my-drawer-2" type="checkbox" class="drawer-toggle" />
+        
+        <div class="drawer-content flex flex-col">
+            <div class="navbar bg-base-100 shadow-sm px-6 w-full flex justify-between">
+                <div class="flex-none lg:hidden">
+                    <label for="my-drawer-2" class="btn btn-square btn-ghost">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="inline-block w-6 h-6 stroke-current"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </label>
+                </div>
+                <div class="flex-1">
+                    <a class="text-2xl font-bold !text-ksa-green">Rassad</a>
+                </div>
+                <div class="flex-none">
+                    <label class="swap swap-rotate btn btn-ghost btn-circle">
+                        <input type="checkbox" id="theme-toggle" />
+                        <svg class="swap-off fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z"/></svg>
+                        <svg class="swap-on fill-current w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z"/></svg>
+                    </label>
+                </div>
+            </div>
+
+            <main class="p-6">
+                <div class="max-w-2xl mx-auto bg-base-100 rounded-box shadow p-8">
+                    <h1 class="text-2xl font-bold mb-8 !text-ksa-green border-b pb-4">إعدادات النظام</h1>
+                    
+                    <div class="space-y-6">
+
+                        <!-- ① تنبيهات البريد الإلكتروني -->
+                        <div>
+                            <div class="mb-4">
+                                <h3 class="font-bold">تنبيهات البريد الإلكتروني</h3>
+                                <p class="text-sm text-gray-500">إرسال تقرير يومي بالأخطاء المرصودة</p>
+                            </div>
+
+                            <!-- حقل البريد -->
+                            <div class="form-control w-full mb-3">
+                                <input type="email" id="email-input"
+                                    class="input input-bordered w-full"
+                                    placeholder="example@domain.com"
+                                    dir="ltr" />
+                                <span id="email-error" class="text-red-500 text-xs mt-1 hidden"></span>
+                            </div>
+
+                            <!-- زر الإرسال -->
+                            <button id="btn-send-report" class="btn w-full font-bold"
+                                style="background-color:#0F6E56; color:#fff;">
+                                اشتراك
+                            </button>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <!-- ② لغة النظام — عربي فقط -->
+                        <div class="form-control w-full">
+                            <label class="label"><span class="label-text font-bold">لغة النظام</span></label>
+                            <div class="input input-bordered w-full bg-base-200 flex items-center gap-2 cursor-not-allowed select-none">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                                </svg>
+                                <span class="text-base-content">العربية</span>
+                                <span class="mr-auto badge badge-sm" style="background-color:#e8f5f1;color:#0F6E56;border:none;">الافتراضي</span>
+                            </div>
+                            <label class="label pt-1">
+                                <span class="label-text-alt text-gray-400">اللغة الوحيدة المدعومة حالياً</span>
+                            </label>
+                        </div>
+
+
+
+                    </div>
+
+                    <script>
+                    // لا يوجد toggle — الحقل والزر دائماً ظاهران
+                    const emailInput = document.getElementById('email-input');
+                    const emailError = document.getElementById('email-error');
+                    const btnSend    = document.getElementById('btn-send-report');
+
+                    // إخفاء الخطأ عند الكتابة
+                    emailInput.addEventListener('input', function() {
+                        emailError.classList.add('hidden');
+                        emailInput.classList.remove('input-error');
+                    });
+
+                    // إرسال التقرير
+                    btnSend.addEventListener('click', function() {
+                        const val        = emailInput.value.trim();
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                        if (!val) {
+                            emailError.textContent = 'الرجاء إدخال البريد الإلكتروني';
+                            emailError.classList.remove('hidden');
+                            emailInput.classList.add('input-error');
+                            emailInput.focus();
+                            return;
+                        }
+                        if (!emailRegex.test(val)) {
+                            emailError.textContent = 'صيغة البريد الإلكتروني غير صحيحة';
+                            emailError.classList.remove('hidden');
+                            emailInput.classList.add('input-error');
+                            emailInput.focus();
+                            return;
+                        }
+
+                        emailError.classList.add('hidden');
+                        emailInput.classList.remove('input-error');
+                        emailInput.classList.add('input-success');
+                        btnSend.textContent = 'جارٍ الإرسال...';
+                        btnSend.disabled = true;
+
+                        setTimeout(() => {
+                            btnSend.innerHTML = '✓ &nbsp;تم إرسال التقرير بنجاح';
+                            setTimeout(() => {
+                                btnSend.textContent = 'اشتراك';
+                                btnSend.disabled = false;
+                                emailInput.classList.remove('input-success');
+                            }, 3000);
+                        }, 1200);
+                    });
+
+
+                    </script>
+                </div>
+            </main>
+        </div> 
+
+        <div class="drawer-side border-l border-base-300">
+            <label for="my-drawer-2" class="drawer-overlay"></label> 
+            <ul class="menu p-4 w-64 min-h-full bg-base-100 text-base-content text-lg font-medium">
+                <li class="mb-4 text-center !text-ksa-green font-bold text-2xl">Rassad</li>
+                <li><a href="index.html">لوحة التحكم</a></li>
+                <li><a href="live_form.html">الاستمارة الحية</a></li>
+                <li><a href="upload.html">رفع ملفات Excel</a></li>
+                <li><a href="logs.html">سجل الأخطاء</a></li>
+                <li><a href="rules.html" >القواعد</a></li>
+                <li><a href="settings.html"class="active bg-ksa-green text-white">الإعدادات</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="api.js"></script>
+    <script src="events.js"></script>
+</body>
+</html>

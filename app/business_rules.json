@@ -1,0 +1,2454 @@
+[
+  {
+    "rule_id": 2001,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<15] AND RelativeGrid (B_02) = [Head of household] THEN Hard error",
+    "error_message_en": "Error 2001: The age is less than 15 years old and the RelativeGrid is head of household",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<15"
+      }
+    ]
+  },
+  {
+    "rule_id": 2011,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) <17 AND HATLEVEL (B08) = [Secondary and above] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<17"
+      }
+    ]
+  },
+  {
+    "rule_id": 2012,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<19] AND HATLEVEL (B08) = [Diploma and above] THEN Hard error",
+    "error_message_en": "Error 2012: The individual is under 19 years of age and the edcuation level is higher than secondary",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<19"
+      }
+    ]
+  },
+  {
+    "rule_id": 2013,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<21] AND HATLEVEL (B08) = [Bachelor degree and above] THEN Hard error",
+    "error_message_en": "Error 2013: The age of the individual is less than 21 and education level is greater than diploma",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<21"
+      }
+    ]
+  },
+  {
+    "rule_id": 2015,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<23] AND HATLEVEL (B08) = [Master's and above] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<23"
+      }
+    ]
+  },
+  {
+    "rule_id": 2016,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<25] AND HATLEVEL (B08) = [PhD and above] THEN Hard error",
+    "error_message_en": "Error 2016: The age of the individual is less than 25 and education level is doctorate",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<25"
+      }
+    ]
+  },
+  {
+    "rule_id": 2017,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [<secondary] AND HATFIELD216 (B08b) = [Greater than 009999] THEN Hard error",
+    "error_message_en": "Error 2017: Education level is secondary  and specialization is university level",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "<secondary"
+      }
+    ]
+  },
+  {
+    "rule_id": 2018,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [>secondary] AND HATFIELD216 (B08b) = [Lower than 011000] THEN Hard error",
+    "error_message_en": "Error 2018: Education level is greater than secondary and the specialization is secondary level",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": ">secondary"
+      }
+    ]
+  },
+  {
+    "rule_id": 2020,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [If there is one existing, cannot have a second one] THEN Hard error",
+    "error_message_en": "Error 2020: Head of household has already been chosen",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2021,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<16] AND SEEKDUR_TIME (D_04) = [Greater than 1 year] THEN Hard error",
+    "error_message_en": "Error 2021: The age of the individual does not fit the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<16"
+      }
+    ]
+  },
+  {
+    "rule_id": 2025,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<20] AND SEEKDUR_TIME (D_04) = [Greater than 2 years] THEN Hard error",
+    "error_message_en": "Error 2025: The age of the individual idoes not fit the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<20"
+      }
+    ]
+  },
+  {
+    "rule_id": 2026,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<16] AND HATLEVEL (B08) = [Intermediate education] AND SEEKDUR_TIME (D_04) = [Greater than 2 years] THEN Hard error",
+    "error_message_en": "Error 2026: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<16"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Intermediate education"
+      }
+    ]
+  },
+  {
+    "rule_id": 2027,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<18] AND HATLEVEL (B08) = [Secondary] AND SEEKDUR_TIME (D_04) = [Greater than 2 years] THEN Hard error",
+    "error_message_en": "Error 2027: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<18"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Secondary"
+      }
+    ]
+  },
+  {
+    "rule_id": 2028,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<20] AND HATLEVEL (B08) = [>Secondary] AND SEEKDUR_TIME (D_04) = [Greater than 2 years] THEN Hard error",
+    "error_message_en": "Error 2028: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<20"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": ">Secondary"
+      }
+    ]
+  },
+  {
+    "rule_id": 2029,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<22] AND HATLEVEL (B08) = [Bachelor's] AND SEEKDUR_TIME (D_04) = [Greater than 1 year] THEN Hard error",
+    "error_message_en": "Error 2029&2030&2032: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<22"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Bachelor's"
+      }
+    ]
+  },
+  {
+    "rule_id": 2030,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<24] AND HATLEVEL (B08) = [Bachelor's] AND SEEKDUR_TIME (D_04) = [Greater than 1 year] THEN Hard error",
+    "error_message_en": "Error 2029&2030&2032: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<24"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Bachelor's"
+      }
+    ]
+  },
+  {
+    "rule_id": 2031,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [Spouse] AND MARSTAT (B_07) = [Not married] THEN Hard error",
+    "error_message_en": "Error 2031: The individual is a husband or wife, the marital status must be married",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Spouse"
+      }
+    ]
+  },
+  {
+    "rule_id": 2032,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<24] AND HATLEVEL (B08) = [Masters] AND SEEKDUR_TIME (D_04) = [Greater than 1 year] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<24"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Masters"
+      }
+    ]
+  },
+  {
+    "rule_id": 2033,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<26] AND HATLEVEL (B08) = [PhD] AND SEEKDUR_TIME (D_04) = [Greater than 1 year] THEN Hard error",
+    "error_message_en": "Error 2033: The age of the individual and education level does not fit with the duration of the job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<26"
+      },
+      {
+        "link": "AND",
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "PhD"
+      }
+    ]
+  },
+  {
+    "rule_id": 2035,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<40] AND SEEKREASLFS (D_07) = [Employers think I am too old to work] THEN Hard error",
+    "error_message_en": "Error 2035: Age does not match the reason for job search",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<40"
+      }
+    ]
+  },
+  {
+    "rule_id": 2042,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [Son in-law/daughter-in law] AND MARSTAT (B_07) = [Not married] THEN Hard error",
+    "error_message_en": "Error 2042: The individual is son/daughter in law, the marital status must be married",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Son in-law/daughter-in law"
+      }
+    ]
+  },
+  {
+    "rule_id": 2047,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<18] AND ISCO4D_Title (C_07) = [>=111101 & <=111301] THEN Hard error",
+    "error_message_en": "Error 2047: The profession is a government manager and the age is under 18",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<18"
+      }
+    ]
+  },
+  {
+    "rule_id": 2049,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<22] AND ISCO4D_Title (C_07) = [>=2111101 & <=215911] THEN Hard error",
+    "error_message_en": "Error 2049: The profession is specialist and the age is less than 22",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<22"
+      }
+    ]
+  },
+  {
+    "rule_id": 2051,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<17] AND ISCO4D_Title (C_07) = [311101-325911] THEN Hard error",
+    "error_message_en": "Error 2051: The profession is a technical profession and the age is less than 17",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<17"
+      }
+    ]
+  },
+  {
+    "rule_id": 2053,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [Grandfather/Grandmother] AND MARSTAT (B_07) = [Never married] THEN Hard error",
+    "error_message_en": "Error 2053: The relationship does not fit with the marital status",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Grandfather/Grandmother"
+      }
+    ]
+  },
+  {
+    "rule_id": 2054,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT (B_03aa) = [Not Saudi] AND ISCO4D_Title (C_07) = [<=111301] THEN Hard error",
+    "error_message_en": "Error 2054: Nationality does not fit with the profession",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2058,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 211101 to 263602] AND HATLEVEL (B08) = [Less than secondary] THEN Hard error",
+    "error_message_en": "Error 2058: The profession does not fit the education level",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2060,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 311101 to 325911] AND HATLEVEL (B08) = [Less than secondary] THEN Hard error",
+    "error_message_en": "Error 2060: The profession is not suitable for the education level",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2062,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 111101 to 111301] AND ISIC3D (C_09) = [<>841100-843090] THEN Warning",
+    "error_message_en": "Error 2062: Profession within government professions and economic activity is not a governmental activity",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2064,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid & DoBday, DoBMonth, DoBYear (B_02 & B_04a) = [Age difference between head of household and sons less than 15 years] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2065,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [>=521101 & <=524905] AND ISIC3D (C_09) = [841100-843090] THEN Warning",
+    "error_message_en": "Error 2065: Profession is within sales and economic activity is governmental",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ">=521101 & <=524905"
+      }
+    ]
+  },
+  {
+    "rule_id": 2067,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [=011004,011005,011006,021004,021005,021006,031004,031005,031006] AND ISIC3D (C_09) = [<>842300] THEN Hard error",
+    "error_message_en": "Error 2067: The profession does not match the economic activity",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "=011004,011005,011006,021004,021005,021006,031004,031005,031006"
+      }
+    ]
+  },
+  {
+    "rule_id": 2069,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [011004,011005,011006,021004,021005,021006,031004,031006,031006] AND ISIC3D (C_09)<> 842300 THEN Hard error",
+    "error_message_en": "Error 2069: The profession does not match the economic activity",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "011003, 021003, 031003"
+      }
+    ]
+  },
+  {
+    "rule_id": 2071,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [011001,011002,011003,021001,021002,021003,031001,031002,031003] AND ISIC3D (C_09) <>842200 THEN Hard error",
+    "error_message_en": "Error 2071: The profession does not match the economic activity",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "011001, 011002, 021001, 021001, 031001, 031002"
+      }
+    ]
+  },
+  {
+    "rule_id": 2073,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 011001 to 031006] AND JobSector (C_10) = [Not public sector] THEN Hard error",
+    "error_message_en": "Error 2073: The profession does not fit with the sector selected",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 011001 to 031006"
+      }
+    ]
+  },
+  {
+    "rule_id": 2075,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If RelativeGrid (B_02) = [Grandmother or grandfather] AND DoBDay, DoBMonth, DoBYear (B_04a) = [Less than 30] THEN Hard error",
+    "error_message_en": "Error 2075: The individual is a grandfather/grandmother and is under 30 years of age",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Grandmother or grandfather"
+      }
+    ]
+  },
+  {
+    "rule_id": 2076,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If JobSector (C_10) = [Not public sector] AND ISIC3D (C_09) = [>=841100 & <=843090] THEN Hard error",
+    "error_message_en": "Error 2076: Economic activity is governmental and sector selected is non-public",
+    "conditions": [
+      {
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Not public sector"
+      }
+    ]
+  },
+  {
+    "rule_id": 2078,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<17] AND JobSector (C_10) = [Public sector] THEN Hard error",
+    "error_message_en": "Error 2078: The age is less than 17 and sector selected is public sector",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<17"
+      }
+    ]
+  },
+  {
+    "rule_id": 2082,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "IF Stapro_Empstat IN [2,3,5] THEN\n         JobSector IN [3,5,97] ",
+    "error_message_en": "Error 2082: Employment status does not fit with sector type selected",
+    "conditions": [
+      {
+        "variable": "Stapro_Empstat",
+        "field_tag": "C_11",
+        "condition": "An employer OR an own-account worker OR a helper"
+      }
+    ]
+  },
+  {
+    "rule_id": 2085,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISIC3D (C_09) = [Between 970001 to 970009] AND JobSector (C_10) = [Not domestic worker] THEN Hard error",
+    "error_message_en": "Error 2085: The economic activity does not fit with the type of sector and the individual's RelativeGrid",
+    "conditions": [
+      {
+        "variable": "ISIC3D",
+        "field_tag": "C_09",
+        "condition": "Between 970001 to 970009"
+      }
+    ]
+  },
+  {
+    "rule_id": 2086,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If RelativeGrid (B_02)((RelativeGrid_Scratch\n[B16])) = [Domestic worker] AND JobSector (C_10) = [Not domestic worker] THEN Hard error",
+    "error_message_en": "Error 2086: The individual is a domestic worker and the type of sector selected is not a domestic worker",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Domestic worker"
+      }
+    ]
+  },
+  {
+    "rule_id": 2088,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ACT_1 (C_15a) = [More than 7 days] THEN Hard error",
+    "error_message_en": "Error 2088: The days of the week can be no more than seven days",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2090,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If MARSTAT (B_07) = [Never married] AND RelativeGrid (B_02) = [Have son/spouse/grandson/granddaughter] THEN Hard error",
+    "error_message_en": "Error 2053&2090: Marital status has never been married and there is a wife or wife of a son or sons or grandchildren",
+    "conditions": [
+      {
+        "variable": "MARSTAT",
+        "field_tag": "B_07",
+        "condition": "Never married"
+      }
+    ]
+  },
+  {
+    "rule_id": 2099,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [No schooling] AND ISCO4D_Title (C_07) = [521101-524905] THEN Warning",
+    "error_message_en": "Error 2099: Profession is sales and no appropriate education level exists",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "No schooling"
+      }
+    ]
+  },
+  {
+    "rule_id": 2101,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 233001 and 233024] AND HATFIELD216 (B08b) = [<011411 (except 011101-011104 & 011308 & 011403-011406)] AND HATLEVEL (B08) = [Less than secondary] THEN Hard error",
+    "error_message_en": "Error 2101: The profession is a secondary teacher and the education level is less than a secondary education",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 233001 and 233024"
+      },
+      {
+        "link": "AND",
+        "variable": "HATFIELD216",
+        "field_tag": "B08b",
+        "condition": "<011411 (except 011101-011104 & 011308 & 011403-011406)"
+      }
+    ]
+  },
+  {
+    "rule_id": 2102,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 711101 to 754903] AND HATLEVEL (B08) = [University] THEN Warning",
+    "error_message_en": "Error 2102: The profession is a worker and the individual's education level is university",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 711101 to 754903"
+      }
+    ]
+  },
+  {
+    "rule_id": 2106,
+    "error_type": "Warning",
+    "action": "Missing -  excluded due to the duplication - 2106 is the  same as 3050",
+    "summary": "If HATLEVEL (B08) = [University degree or higher] AND HATFIELD216 (B08b) = [Between 051102 and 092301] AND NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Less than 5000 SAR] THEN Warning",
+    "error_message_en": "Error 2106: Specialization is scientific, salary is less than 5000 riyals and nationality is Saudi",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "University degree or higher"
+      },
+      {
+        "link": "AND",
+        "variable": "HATFIELD216",
+        "field_tag": "B08b",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 2107,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If ISCO4D_Title (C_07) = [Between 112003 to 14390] AND NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Less than 5000 SAR] THEN Warning",
+    "error_message_en": "Error 2107: The profession is a manager and the salary is less than 5000 riyals and the nationality is Saudi",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 112003 to 14390"
+      },
+      {
+        "link": "AND",
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 2108,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If ISCO4D_Title (C_07) = [Between 216201 to 211101] AND NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Less than 5000 SAR] THEN Warning",
+    "error_message_en": "Error 2108: The profession is a specialist and the salary is less than 5000 riyals and the nationality is Saudi",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 216201 to 211101"
+      },
+      {
+        "link": "AND",
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 2109,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 311101 to 325911] AND NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Less than 5000 SAR] THEN Warning",
+    "error_message_en": "Error 2109: The profession is a technical profession, the salary is less than 3000 riyals and the nationality is Saudi",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 311101 to 325911"
+      },
+      {
+        "link": "AND",
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 2112,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If Sex (B_03d) = [Female] AND MARSTAT (B_07) = [Never been married] AND No WkREason LFS (C_05a) = [Maternity leave] THEN Hard error",
+    "error_message_en": "Error 2112: The individual is a female who has never had a husband and reason for the absence is maternity leave",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Female"
+      },
+      {
+        "link": "AND",
+        "variable": "MARSTAT",
+        "field_tag": "B_07",
+        "condition": "Never been married"
+      }
+    ]
+  },
+  {
+    "rule_id": 2114,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "IF Wstator_PaidLFS1a=yes and\n         (Stapro_Empsta Not equal 1), ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "Wstator_PaidLFS1a",
+        "field_tag": "C_01",
+        "condition": "Yes"
+      }
+    ]
+  },
+  {
+    "rule_id": 2115,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "IF Wstator_PaidLFS1b= Yes and\n         (Stapro_Empstat not equal 2 OR 3), THEN Warning",
+    "error_message_en": "Error 2115: Inidivdual responded yes to C_02 and the employment status does not equal to \"In (your/his/her) own business activity\", or \"Helping in a family or household business\"",
+    "conditions": [
+      {
+        "variable": "Wstator_PaidLFS1b",
+        "field_tag": "C_02",
+        "condition": "Yes"
+      }
+    ]
+  },
+  {
+    "rule_id": 2117,
+    "error_type": "Hard error",
+    "action": "DOES NOT MAKE SENSE - driver for Uber, Careem, etc may be different then hleper (for example, may be an employee)",
+    "summary": "If Wstator_PaidLFS2a (C_04a) = [Yes] AND Stapro_Empstat (C_11) = [NOT a helper in a family business] THEN Hard error",
+    "error_message_en": "Error 2117: The answer to question C_03 is yes and the employment status does not match",
+    "conditions": [
+      {
+        "variable": "Wstator_PaidLFS2a",
+        "field_tag": "C_04a",
+        "condition": "Yes"
+      }
+    ]
+  },
+  {
+    "rule_id": 2119,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If Sex (B_15) = [Male] AND ISIC3D (C_09) = [851022, 851026, 851032, 851034] THEN Hard error ...Except for the profession of janitor(515301)",
+    "error_message_en": "Error 2119: Sex is male and economic activity selected not for males",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Male"
+      }
+    ]
+  },
+  {
+    "rule_id": 2121,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If Sex (B_15) = [Female] AND ISIC3D (C_09) = [851021, 851025, 851031, 851033] THEN Hard error",
+    "error_message_en": "Error 2121: Sex is female and economic activity selected not for females",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Female"
+      }
+    ]
+  },
+  {
+    "rule_id": 2123,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If Sex (B_15) = [Male] AND ISIC3D (C_09) = [852112] THEN Hard error",
+    "error_message_en": "Error 2123: Sex is male and economic activity selected not for males",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Male"
+      }
+    ]
+  },
+  {
+    "rule_id": 2125,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If Sex (B_15) = [Female] AND ISIC3D (C_09) = [852111] THEN Hard error",
+    "error_message_en": "Error 2125: Sex is female and economic activity selected not for females",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Female"
+      }
+    ]
+  },
+  {
+    "rule_id": 2141,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<15] AND RelativeGrid (B_02) = [Domestic worker] THEN Hard error",
+    "error_message_en": "Error 2141: Age less than 15 years and RelativeGrid is domestic worker ",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<15"
+      }
+    ]
+  },
+  {
+    "rule_id": 2146,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [Head of household] AND A_08 (A_08) = [Blank/error] THEN Hard error",
+    "error_message_en": "Error 2146: enter the mobile ",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Head of household"
+      }
+    ]
+  },
+  {
+    "rule_id": 2148,
+    "error_type": "",
+    "action": "Not clear - The condition is missing",
+    "summary": "If N/A (n/a) = [UNKNOWN] THEN N/A",
+    "error_message_en": "Error 2148: N/A",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3005,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear(AGE (B13) = >31 AND Educstat_LFS (B_09) = [Yes] THEN Warning",
+    "error_message_en": "Error 3005: Are you sure that the individual is still enrolled in education in the current period?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": ">31"
+      }
+    ]
+  },
+  {
+    "rule_id": 3006,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If SEEKDUR_TIME (D_04) = [More than 2 years] THEN Warning",
+    "error_message_en": "Error 3006: Are you sure of the duration of job search is more than 2 years?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3007,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<40] AND SEEKREASLFS (D_07) = [Retired] THEN Warning",
+    "error_message_en": "Error 3007: Age is less than 40 years old and the reason for not looking is retired, are you sure of the answer?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<40"
+      }
+    ]
+  },
+  {
+    "rule_id": 3009,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<21] AND ISCO4D_Title (C_07) = [>=111101 & <=143903] THEN Warning",
+    "error_message_en": "Error 3009: Age less than 21 and profession is managers, legislators and business managers",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<21"
+      }
+    ]
+  },
+  {
+    "rule_id": 3011,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [>60] AND ISCO4D_Title (C_07) = [011001-031006] THEN Warning",
+    "error_message_en": "Error 3011: Age is over 60 years old and profession is military",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": ">60"
+      }
+    ]
+  },
+  {
+    "rule_id": 3015,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATFIELD216 (B08b) = [<011413] AND ISCO4D_Title (C_07) = [211101-216201] THEN Warning",
+    "error_message_en": "Error 3015: Are you sure about the specialization and profession?",
+    "conditions": [
+      {
+        "variable": "HATFIELD216",
+        "field_tag": "B08b",
+        "condition": "<011413"
+      }
+    ]
+  },
+  {
+    "rule_id": 3016,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [Bachelor's and above] AND HATFIELD216 (B08b) = [>=061999] AND ISCO4D_Title (C_07) = [Greater than 622401] THEN Warning",
+    "error_message_en": "Error 3016: Are you sure about the specialization and profession?",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3018,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [>60] AND ISIC3D (C_09) = [>=841100 & <=843090] THEN Warning",
+    "error_message_en": "Error 3018: Age over 60 years old and economic activity is governmental, are you sure of economic activity?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": ">60"
+      }
+    ]
+  },
+  {
+    "rule_id": 3020,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<18] AND Stapro_Empstat (C_11) = [An own account worker] THEN Warning",
+    "error_message_en": "Error 3020: Age and economic activity contradict, are you sure of the answer?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<18"
+      }
+    ]
+  },
+  {
+    "rule_id": 3022,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If ISCO4D_Title (C_07) = [111101] AND JobSector (C_10) = [Non governmental/non-public sector] THEN Warning",
+    "error_message_en": "Error 3022: Profession is within government services and managers and sector selected is public sector, are you sure of the answer?",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": 111101
+      }
+    ]
+  },
+  {
+    "rule_id": 3024,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT (B_03aa) = [Saudi] AND JobSector (C_10) = [Domestic worker] THEN Warning",
+    "error_message_en": "Error 3024: Individual is Saudi and the sector selected is domestic worker, are you sure of the selection?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3026,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "IF SecHHL.HHLPerson[pIndex].Nat='682' AND JobSector IN [_1,_2], and\n    MIE_SOCPRO =No, Then Warning ",
+    "error_message_en": "Error 3026: Individual is Saudi and sector selected is government or semi government and there is no participation for retirement, are you sure?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      },
+      {
+        "link": "AND",
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Private sector OR Public sector (1 OR 2)"
+      }
+    ]
+  },
+  {
+    "rule_id": 3027,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If Cut_5 (C_15) = [Less than 20] THEN Warning",
+    "error_message_en": "Error 3027-3028: Usual working hours are less than 20 hours or more than 48 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3028,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If Cut_5 (C_15) = [More than 48] THEN Warning",
+    "error_message_en": "Error 3027-3028: Usual working hours are less than 20 hours or more than 48 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3030,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ACT_1 > 48 [More than 48] THEN Warning",
+    "error_message_en": "Error 3030: The actual working hours are more than 48 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3031,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If JobSector (C_10) = [Public sector] AND Cut_5 (C_15) = [Less than 35] THEN Warning",
+    "error_message_en": "Error 3031: Sector selected is public sector and usual working hours are less than 35 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Public sector"
+      }
+    ]
+  },
+  {
+    "rule_id": 3032,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If JobSector (C_10) = [Public sector] AND ACT_1 (C_15a) = [Less than 35] THEN Warning",
+    "error_message_en": "Error 3032: Sector selected is public sector and actual working hours less than 35 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Public sector"
+      }
+    ]
+  },
+  {
+    "rule_id": 3035,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If JobSector (C_10) = [Private sector] AND Cut_5 (C_15) = [Less than 40] THEN Warning",
+    "error_message_en": "Error 3035: Sector is private sector and usual working hours ae less than 40 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Private sector"
+      }
+    ]
+  },
+  {
+    "rule_id": 3036,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If JobSector (C_10) = [Private sector] AND ACT_1 (C_15a) = [Less than 40] THEN Warning",
+    "error_message_en": "Error 3036: Sector is private sector and actual working hours are less than 40 hours, are you sure of the working hours?",
+    "conditions": [
+      {
+        "variable": "JobSector",
+        "field_tag": "C_10",
+        "condition": "Private sector"
+      }
+    ]
+  },
+  {
+    "rule_id": 3039,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If MonthlySalary1 (C_17) = [Under 500 SAR] THEN Warning",
+    "error_message_en": "Error 3039: Are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3042,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [>30] AND MonthlySalary1 (C_17) = [Under 1000 SAR] THEN Warning",
+    "error_message_en": "Error 3042: Are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": ">30"
+      }
+    ]
+  },
+  {
+    "rule_id": 3043,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If RelativeGrid (B_02) = [Head of household] AND MonthlySalary1 (C_17) = [Under 2000 SAR] THEN Warning",
+    "error_message_en": "Error 3043: Are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Head of household"
+      }
+    ]
+  },
+  {
+    "rule_id": 3044,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Under 3000 SAR] THEN Warning",
+    "error_message_en": "Error 3044: Are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3047,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [University degree or higher] AND MonthlySalary1 (C_17) = [Under 3000 SAR] THEN Warning",
+    "error_message_en": "Error 3047: Wage does not match the educational level, are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "University degree or higher"
+      }
+    ]
+  },
+  {
+    "rule_id": 3050,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [University degree or higher] AND HATFIELD216 (B08b) = [Between 051102 and 092301] AND NAT (B_03aa) = [Saudi] AND MonthlySalary1 (C_17) = [Under 5000 SAR] THEN Warning",
+    "error_message_en": "Error 3050: Wage does not match the educational level, are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "University degree or higher"
+      },
+      {
+        "link": "AND",
+        "variable": "HATFIELD216",
+        "field_tag": "B08b",
+        "condition": "Between 051102 and 092301"
+      },
+      {
+        "link": "AND",
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3053,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [Diploma] AND HATFIELD216 (B08b) = [Between 051102 and 092301] AND MonthlySalary1 (C_17) = [Less than 3000] THEN Warning",
+    "error_message_en": "Error 3053: Wage does not match the educational level, are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Diploma"
+      },
+      {
+        "link": "AND",
+        "variable": "HATFIELD216",
+        "field_tag": "B08b",
+        "condition": "Between 051102 and 092301"
+      }
+    ]
+  },
+  {
+    "rule_id": 3056,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [>=112003 & <=143903] AND MonthlySalary1 (C_17) = [Under 5000 SAR] THEN Warning",
+    "error_message_en": "Error 3056: Wage is not suitable for the profession, are you sure of wage?",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ">=112003 & <=143903"
+      }
+    ]
+  },
+  {
+    "rule_id": 3062,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [311101-325911] AND MonthlySalary1 (C_17) = [Under 3000 SAR] THEN Warning",
+    "error_message_en": "Error 3062: Wage is not suitable for the profession, are you sure of Wage?",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "311101-325911"
+      }
+    ]
+  },
+  {
+    "rule_id": 3065,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [>=411001 & <=441901] AND MonthlySalary1 (C_17) = [Under 2000 SAR] THEN Warning",
+    "error_message_en": "Error 3065: Wage is not suitable for the profession, are you sure of Wage?",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": ">=411001 & <=441901"
+      }
+    ]
+  },
+  {
+    "rule_id": 3068,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If MonthlySalary1 (C_17) = [More than 50000] THEN Warning",
+    "error_message_en": "Error 3068: Are you sure of the wage?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3071,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<25] AND MonthlySalary1 (C_17) = [More than 10000] THEN Warning",
+    "error_message_en": "Error 3071: Are you sure of your wage and age?",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<25"
+      }
+    ]
+  },
+  {
+    "rule_id": 3074,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If NAT (B_03aa) = [NOT Saudi] AND HATLEVEL (B08) = [Less than secondary] AND MonthlySalary1 (C_17) = [More than 5000] THEN Warning",
+    "error_message_en": "Error 3074: Are you sure of the wage and education level?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "NOT Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3077,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If ISCO4D_Title (C_07) = [Between 511101 and 932101] AND NAT (B_03aa) = [NOT Saudi] AND MonthlySalary1 (C_17) = [Greater than 5000] THEN Warning",
+    "error_message_en": "Error 3077: Are you sure of your wage?",
+    "conditions": [
+      {
+        "variable": "ISCO4D_Title",
+        "field_tag": "C_07",
+        "condition": "Between 511101 and 932101"
+      },
+      {
+        "link": "AND",
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "NOT Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3079,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "         IF Stapro_Empstat=2 OR Stapro_Empstat=3 THEN \n              SecHHL.HHLPerson[pIndex].Nat='682'  ",
+    "error_message_en": "Error 3079-3081: Are you sure of the employment status and nationality?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Not Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3081,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "         IF Stapro_Empstat=2 OR Stapro_Empstat=3 THEN \n              SecHHL.HHLPerson[pIndex].Nat='682'  ",
+    "error_message_en": "Error 3079-3081: Are you sure of the employment status and nationality?",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Not Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3088,
+    "error_type": "Warning",
+    "action": "Should be updated - new roster",
+    "summary": "If LOOKWORKLFS (D_01) = [Yes] AND RelativeGrid (B_16) = [Head of household] THEN Warning",
+    "error_message_en": "Error 3088: Individual is a head of household and looking for a job, are you sure?",
+    "conditions": [
+      {
+        "variable": "LOOKWORKLFS",
+        "field_tag": "D_01",
+        "condition": "Yes"
+      }
+    ]
+  },
+  {
+    "rule_id": 3092,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT\n[B04b] = [Saudi] AND ID\n[B04a] <> [Starts with 1] THEN Hard error",
+    "error_message_en": "Error 3092: Saudi nationality cannot be selected since ID does not start with 1",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 3095,
+    "error_type": "Warning",
+    "action": "Not clear - The condition is missing",
+    "summary": "If JobSector (C_10) = [Public sector] THEN Warning",
+    "error_message_en": "Error 3095: Are you sure of JobSector=1?",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4000,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If HATLEVEL (B08) = [Early childhood & pre-primary] AND HATYEAR minus Age (B_08ba) = [Less than 3] THEN Hard error",
+    "error_message_en": "Error 4000: Early childhood & pre-primary: Minimum age 3",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Early childhood & pre-primary"
+      }
+    ]
+  },
+  {
+    "rule_id": 4001,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If HATLEVEL (B08) = [Elementary & primary education] AND HATYEAR minus Age (B_08ba) = [Less than 10] THEN Hard error",
+    "error_message_en": "Error 4001: Elementary & primary education: Minimum age 10",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Elementary & primary education"
+      }
+    ]
+  },
+  {
+    "rule_id": 4002,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If HATLEVEL (B08) = [Intermediate education] AND HATYEAR minus Age (B_08ba) = [Less than 14] THEN Hard error",
+    "error_message_en": "Error 4002: Intermediate education: Minimum age 14",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Intermediate education"
+      }
+    ]
+  },
+  {
+    "rule_id": 4004,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If HATLEVEL (B08) = [Diploma] AND HATYEAR minus Age (B_08ba) = [Less than 19] THEN Hard error",
+    "error_message_en": "Error 4004: Diploma: Minimum age 19",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Diploma"
+      }
+    ]
+  },
+  {
+    "rule_id": 4005,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If HATLEVEL (B08) = [Bachelor degree] AND HATYEAR minus Age (B_08ba) = [Less than 21] THEN Hard error",
+    "error_message_en": "Error 4005: Bachelor degree: Minimum age 21",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4006,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) = [Masters] AND HATYEAR minus Age (B_08ba) = [Less than 23] THEN Hard error",
+    "error_message_en": "Error 4006: Masters: Minimum age 23",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "Masters"
+      }
+    ]
+  },
+  {
+    "rule_id": 4007,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) = [PhD] AND HATYEAR minus Age (B_08ba) = [Less than 25] THEN Hard error",
+    "error_message_en": "Error 4007: PhD: Minimum age 25",
+    "conditions": [
+      {
+        "variable": "HATLEVEL",
+        "field_tag": "B08",
+        "condition": "PhD"
+      }
+    ]
+  },
+  {
+    "rule_id": 4030,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) = [<18] AND RelativeGrid (B_02) = [Husband/wife] THEN Warning",
+    "error_message_en": "Error 4030: Individual is husband/wife and age is less than 18",
+    "conditions": [
+      {
+        "variable": "DoBday, DoBMonth, DoBYear",
+        "field_tag": "B_04a",
+        "condition": "<18"
+      }
+    ]
+  },
+  {
+    "rule_id": 4031,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Sex (B_03d) = [Female] AND Wstator_PaidLFS2i (C_04i) = [Yes] THEN Hard error",
+    "error_message_en": "Error 4031: Respondent is female and cannot be Muezzin or Imam",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Female"
+      }
+    ]
+  },
+  {
+    "rule_id": 4032,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "IF MIE_SOCPRO =Yes THEN \n             Cut_1<>4 ",
+    "error_message_en": "Error 4032: Respondent does not have a verbal or written contract. Are you sure?",
+    "conditions": [
+      {
+        "variable": "CUT_1",
+        "field_tag": "C_21",
+        "condition": "No"
+      }
+    ]
+  },
+  {
+    "rule_id": 4033,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If Stapro_Empstat (C_11) = [Employee] AND SizeFirm_Number (C_12d) = [1] THEN Warning",
+    "error_message_en": "Error 4033: Individual is an employee, are you sure number of people who work for the employer is only 1?",
+    "conditions": [
+      {
+        "variable": "Stapro_Empstat",
+        "field_tag": "C_11",
+        "condition": "Employee"
+      }
+    ]
+  },
+  {
+    "rule_id": 4034,
+    "error_type": "Warning",
+    "action": "No action is needed",
+    "summary": "If Wstator_PaidLFS2a (C_04a) = [Yes] AND JobSector (C_10) = [NOT private sector] THEN Warning",
+    "error_message_en": "Error 4034: Individual responded yes to delivery of passengers or orders using Careem, Uber, other means. Are you sure of the sector?",
+    "conditions": [
+      {
+        "variable": "Wstator_PaidLFS2a",
+        "field_tag": "C_04a",
+        "condition": "Yes"
+      }
+    ]
+  },
+  {
+    "rule_id": 4035,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If RelativeGrid (B_02) = [Head of household] AND RelativeGrid (B_02) = [Husband/Wife] AND MARSTAT (B_07) = [NOT married] THEN Hard error",
+    "error_message_en": "Error 4035: Individual is head of household and Husband/Wife exists in the household",
+    "conditions": [
+      {
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Head of household"
+      },
+      {
+        "link": "AND",
+        "variable": "RelativeGrid",
+        "field_tag": "B_02",
+        "condition": "Husband/Wife"
+      }
+    ]
+  },
+  {
+    "rule_id": 4036,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Hatlevel education [B08] = 100, and EDUCLEVEL [B_09aa] NE 244 or 254 Then Hard error ",
+    "error_message_en": "Error 4036: Selected current education level for student should be higher than primary ",
+    "conditions": [
+      {
+        "variable": "Hatlevel education",
+        "field_tag": " [B08]",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4037,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Hatlevel education [B08] = 244 or 254, and EDUCLEVEL [B_09aa] NE 344 or 354 Then Hard error ",
+    "error_message_en": "Error 4037: Selected current education level for student should be higher than intermediate education",
+    "conditions": [
+      {
+        "variable": "Hatlevel education",
+        "field_tag": " [B08]",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4038,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Hatlevel education [B08] = 344 or 354, and EDUCLEVEL [B_09aa] NE 444 or 454, or 544, or 554, or 645, or 646, or 656, or 667, or 746 Then Hard error ",
+    "error_message_en": "Error 4038: Selected current education level for student should be higher than sedondary education",
+    "conditions": [
+      {
+        "variable": "Hatlevel education",
+        "field_tag": " [B08]",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4039,
+    "error_type": "",
+    "action": "",
+    "summary": "If Hatlevel education [B08] = 744 and EDUCLEVEL [B_09aa] NE 747 or 844 ",
+    "error_message_en": "Error 4039: Selected current education level for student should be Master of PHD ",
+    "conditions": [
+      {
+        "variable": "Hatlevel education",
+        "field_tag": " [B08]",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4040,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF SEX_Scratch [B15]=01  AND  RelativeGrid_Scratch [B16]=(3,5,7,9,11,13,15)",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4041,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF SEX_Scratch [B15]=02  AND  RelativeGrid_Scratch [B16]=(2,4,6,8,10,12,14)",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4042,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF b_09a6 (شهر و سنةاتمام الدراسة) لاتكون اقل من  (شهر وسنة جمع بيانات المسح) ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "b_09a6",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4043,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF A_01a_date [A_01aa] = 05  and Exit X_02<> (20,21)خاصه فقط بالمقابلة اللاحقة... ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4044,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF A_01a_hour [A_01ab] = 1 AND Detail Exit [X_02<>32]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4046,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF A_02_reason [A_04a] = 02 AND  Exit [X_02<> (20,21)]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 3096,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "IF AnsDir_Later [B20a] = 01 ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4047,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF RelativeGrid_Scratch [B16] = (10,11) AND [Age difference between head of household  less than 15 years]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4048,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF RelativeGrid_Scratch [B16] = (14,15) AND [Age difference between head of household  less than 30 years]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4050,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF Wstator_PaidLFS2d\n(C_04d)=yes and\n         (Stapro_Empsta Not equal 4), THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "C_04d",
+        "field_tag": "C",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4051,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF HatYear\nB_08ba =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4052,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF Educstat_\nLFS2_1\n[B_09a1] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4054,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF No WkReas\nLFS\n[C_05a] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4055,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IFSignisal_SalaryLFS\n[C_05c]OR Signisal_\nTaskLFS\n[C_05d]OR MIE_SOCPRO =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4056,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF CUT_1 \n[C_21]OR Firm_\nRegister\n[C_12]OR Work_\nLocation\n[C_12c]=98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4057,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF SizeFirm_\nNumber\n[C_12d]ORFirm_PaidLeave\n[C_13] ORFirm_\nSickLeave\n[C_13a]=98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4058,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) =344  AND HATFIELD216 (B08b)<>[ 001106] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "B08",
+        "field_tag": "B",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4059,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) = 354  AND HATFIELD216 (B08b)<> [ 001107 -009999] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "B08",
+        "field_tag": "B",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4060,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF FINDMETHJOB\n[C_23] ORMonthly\nSalary0\n[C_17_0) OR Monthly Salary1\n[C_17]  =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4061,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF  MonthlySalarySaudiProbe [C_30] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4062,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF OFFER_REJ\n[D_03a]  OR QM1\n[D_02c] OR QM1_01 OR QM1_02 OR QM1_03 OR QM1_04 OR QM1_05 =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4063,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IFQM4[D_02d] or QM5\n[D_02e] or QM6\n[D_02f] or QM7\n[D_02g] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4065,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF QM11\n[D_02k] or QM12\n[D_02l] or QM13\n[D_02m] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4066,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF  QM14\n[D_02n] or QM97\n[D_02q] or =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4067,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF  Job Willingness4\n[D_09dd or Job Willingness5\n[D_09dc  or PL015_Bd\n[D_10] =98 THEN \n             AnsDir\n[B19a]<>1",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4068,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IFA_02_hour\n[A_04ba] = 1 AND Detail Exit [X_02<>32]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4069,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If DoBday, DoBMonth, DoBYear (B_04a) ((AGE\n[B13]))<15 AND MARSTAT_Scratch\n[B17] = [1 or 2 or 3 or 4 or 5 or 98] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4070,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If  DoBYear \nYStartWk_\nEmp\n[D_10A1]=1> Year of data collection",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4071,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If  DoBYear YStartWk_\nSelf\n[D_10A2]=1> Year of data collection",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4072,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF RelativeGrid_Scratch [B16] = (04,05) AND [Age difference between head of household  less than 15 years]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4073,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF RelativeGrid_Scratch [B16] = (08,09) AND [Age difference between head of household  less than 30 years]",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4074,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "IF A_01a = 04  and Exit X_02<> (36,37,38,39,99)",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4075,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Hatlevel education [B08] = 444,454,544,554,645,646,656,667,746,747,844   and EDUCLEVEL [B_09aa] <= 354 Then Hard error ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4076,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [<secondary] AND EDUCFIL\n[B_09bb] = [Greater than 009999] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4077,
+    "error_type": "Hard error",
+    "action": "No action is needed",
+    "summary": "If HATLEVEL (B08) = [>secondary] AND EDUCFIL\n[B_09bb] = [Lower than 011000] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4078,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) =344  AND  EDUCFIL\n[B_09bb] <>[ 001106] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4079,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If HATLEVEL (B08) = 354  AND  EDUCFIL\n[B_09bb]<> [ 001107 -009999] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4080,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If Sex (B_15) = [Male] AND  SEEK REASLFS (D_07) = [03] THEN Hard error",
+    "error_message_en": "Rule 4080: Gender Male and Main Reason for Not Looking for a Job (Pregnancy)",
+    "conditions": [
+      {
+        "variable": "Sex",
+        "field_tag": "B_03d",
+        "condition": "Male"
+      }
+    ]
+  },
+  {
+    "rule_id": 4081,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If NAT  (B05c) = [682] AND  SEEK REASLFS (D_07) = [21] THEN Hard error",
+    "error_message_en": "Rule 4081: Nationality: Saudi, main reason for not looking for work: (Non-Saudi dependent who does not hold a work permit)",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4082,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If ISCO4D_Title (C_07) =(011001-031006) AND CUT_1 \n[C_21] <>1  Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "c",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4083,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT\n[B05c] = [Saudi] ANDID\n[B05b] <> [Starts with 1] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 4084,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT\n[B04b] = [non_Saudi] AND ID\n[B04a] = [Starts with 1] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "non_Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 4085,
+    "error_type": "Hard error",
+    "action": "Should be updated - new roster",
+    "summary": "If NAT\n[B05c] = [non_Saudi] AND ID\n[B05b]=[Starts with 1] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "NAT",
+        "field_tag": "B_03aa",
+        "condition": "non_Saudi"
+      }
+    ]
+  },
+  {
+    "rule_id": 4086,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If (Educstat_lfs (B_09) = 5 & Educstat_lfs2_2 (B_09a2)=5 & Non FormT (B_09A3)=5)  AND SEEK REASLFS (D_07) = [2] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4087,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If (Educstat_lfs (B_09) = 5 & Educstat_lfs2_2 (B_09a2)=5 & Non FormT (B_09A3)=5)  AND SEEKREASNO(D_07a)  =[1] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4088,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If (Educstat_lfs (B_09) = 5 & Educstat_lfs2_2 (B_09a2)=5 & Non FormT (B_09A3)=5)  AND AVAIREAS(D_15) = [1] THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4090,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If SEEK\nREASNO\n[D_07a] = 6 &PL015_Bd\n[D_10] = 5 THEN Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4091,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If SEEK\nREASLFS\n[D_07] = 24 &PL015_Bd\n[D_10] = 5 THEN Warning",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4092,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "الإجابات  السابقة أذا كانت متقاعد وضع قواعد تنبية تبدا الربع الثاني 2026م ",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4093,
+    "error_type": "Warning",
+    "action": "",
+    "summary": "If SEEK\nREASNO\n[D_07a] = 6 &Leav\nReasLFS\n[D_10b]<>8 THEN Warning",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  },
+  {
+    "rule_id": 4094,
+    "error_type": "Hard error",
+    "action": "",
+    "summary": "If D_15 = 1 AND CUT_1 \n[C_21] =98  Hard error",
+    "error_message_en": "",
+    "conditions": [
+      {
+        "variable": "",
+        "field_tag": "",
+        "condition": ""
+      }
+    ]
+  }
+]
